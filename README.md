@@ -12,7 +12,7 @@ First, I had to install curl on my machine, which allows data to be transferred 
 
 <img width="655" height="60" alt="Screenshot 2026-12-28 at 10 39 45 AM" src="https://github.com/user-attachments/assets/1b7df3e7-1216-4faf-8917-d89fe70a1895" />
 
-Afterward, I ran the script to install Wazuh on my virtual machine.
+Afterward, I ran the script to install Wazuh on my virtual machine. The result of the script gave our username and password that will be used for the site.
 
 
 
