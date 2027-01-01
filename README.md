@@ -32,6 +32,18 @@ To test out the dashboard, I'm going to attempt to SSH from my Mac to my Linux l
 
 <img width="599" height="231" alt="Screenshot 2026-12-31 at 1 03 41 PM" src="https://github.com/user-attachments/assets/cae6fb28-5a2f-4dce-9322-3193caee5c5a" />
 
+At this point, I expected my dashboard to showcase the SSH attempts that I performed, but it didn't.  
+
+<img width="1728" height="999" alt="Screenshot 2027-01-01 at 9 31 38 AM" src="https://github.com/user-attachments/assets/a90576a3-6518-4c23-9b38-ba981eb294f3" />
+
+I first thought maybe the SSH attempts weren't going through, so I checked my ubuntu laptop's journal. 
+
+<img width="656" height="422" alt="Screenshot From 2027-01-01 09-36-20" src="https://github.com/user-attachments/assets/a0a10a3b-0b3d-4a13-ab21-97176cee39c1" />
+
+Looking at the logs I realized that the SSH attempts were going through.
+
+
+
 
 
 
